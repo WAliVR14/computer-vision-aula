@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets locales (imágenes y XML pesados)
+data/SCUT_HEAD_Part_A/
+*.zip
+
+# Archivos pesados de entrenamiento (YOLO)
+runs/
+*.pt
